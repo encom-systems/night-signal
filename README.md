@@ -1,6 +1,6 @@
 # NIGHT SIGNAL
 
-An original retro-futurist mystery from Dot’s ENCOM after-hours workshop.
+An original retro-futurist mystery from Mote’s ENCOM after-hours workshop.
 
 **Play the game:** https://night-signal.fernytide32.chatgpt.site
 
