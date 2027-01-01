@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 550" role="img" aria-label="Abandoned tidal railway terminus at night">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0a191e"/><stop offset=".62" stop-color="#31504f"/><stop offset="1" stop-color="#af9973"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#62736d"/><stop offset="1" stop-color="#132728"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#52615b"/><stop offset=".5" stop-color="#253c3b"/><stop offset="1" stop-color="#111d1f"/></linearGradient>
+<radialGradient id="lamp"><stop stop-color="#ffdc9c" stop-opacity=".75"/><stop offset="1" stop-color="#ffc36e" stop-opacity="0"/></radialGradient>
+<linearGradient id="fog" x1="1" x2="0"><stop stop-color="#9cae9d" stop-opacity=".38"/><stop offset="1" stop-color="#9cae9d" stop-opacity="0"/></linearGradient>
+<pattern id="brick" width="39" height="20" patternUnits="userSpaceOnUse"><rect width="39" height="20" fill="#3c4641"/><path d="M0 0H39M0 20H39M0 0V10M20 10V20M0 10H39" fill="none" stroke="#151f20" stroke-width="1.5"/></pattern>
+<pattern id="tile" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#5a6254"/><path d="M0 0H36V36" fill="none" stroke="#273330" stroke-width="2"/></pattern>
+</defs>
+<rect width="1100" height="550" fill="url(#sky)"/><circle cx="920" cy="80" r="26" fill="#e6e5cd" opacity=".72"/><path d="M0 296l120-47 170 16 190-38 150 36 120-20 110 14 240-21v314H0z" fill="#243e3e"/><path d="M0 330H1100V550H0z" fill="url(#water)"/>
+<g opacity=".28" stroke="#c4c6a2" fill="none"><path d="M20 369h210m20 18h156m590-14h80M635 397h172m-756 36h115m663 7h142M40 493h200m190 11h160m315 25h100M750 468h116M280 451h80M590 530h164" stroke-width="3"/><path d="M10 345h100m180 12h160m510-12h100M730 419h170M53 473h138M438 480h91m230 0h125M0 535h210" stroke-width="1.5"/></g>
+<!-- tracks and submerged sleepers -->
+<g fill="#1c2929" stroke="#6e7770" stroke-width="4"><path d="M846 325L705 550H665L824 325Z"/><path d="M875 325L1000 550H959L854 325Z"/></g>
+<g stroke="#2a3837" stroke-width="11" opacity=".8"><path d="M812 344h74M791 370h114M766 405h169M730 452h228M686 515h312"/></g>
+<!-- station clock hall -->
+<path d="M0 102L360 32 731 102V349H0Z" fill="url(#brick)" stroke="#182526" stroke-width="5"/>
+<path d="M0 98L360 17 745 98 745 125 360 44 0 125Z" fill="#1c3031" stroke="#728078" stroke-width="4"/>
+<path d="M296 350V186a64 64 0 01128 0v164" fill="#102022" stroke="#728078" stroke-width="9"/>
+<path d="M311 350V186a49 49 0 0198 0v164" fill="#233d3e" stroke="#313f3d" stroke-width="4"/>
+<g fill="none" stroke="#8d8971" opacity=".7"><path d="M320 192h80m-78 42h76m-80 43h80M360 145v204" stroke-width="4"/></g>
+<g fill="#1b2928" stroke="#798175" stroke-width="3"><rect x="35" y="151" width="214" height="170" rx="5"/><rect x="472" y="151" width="214" height="170" rx="5"/></g>
+<g fill="#b88c4b" stroke="#252c29" stroke-width="7"><rect x="56" y="190" width="171" height="94"/><rect x="493" y="190" width="171" height="94" opacity=".2"/></g><g stroke="#34342d" stroke-width="5"><path d="M113 190v94m57-94v94M56 226h171m-171 26h171M550 190v94m57-94v94M493 226h171m-171 26h171"/></g>
+<rect x="54" y="161" width="177" height="27" fill="#1c302d" stroke="#a08d69"/><text x="142" y="180" text-anchor="middle" fill="#e7c88f" font-family="monospace" font-size="15" letter-spacing="2">TICKETS</text>
+<rect x="490" y="161" width="177" height="27" fill="#1d302e" stroke="#78897b"/><text x="578" y="180" text-anchor="middle" fill="#b0c3b1" font-family="monospace" font-size="14" letter-spacing="2">WAITING ROOM</text>
+<!-- clock -->
+<circle cx="360" cy="103" r="40" fill="#101d20" stroke="#b59a68" stroke-width="5"/><circle cx="360" cy="103" r="32" fill="#d6c6a1" stroke="#726643" stroke-width="3"/><g stroke="#332e24" stroke-width="2.5"><path d="M360 74v5m0 48v5m-29-29h5m48 0h5M340 82l3 4m35 34 3 4M380 82l-3 4m-35 34-3 4"/></g><path d="M360 103l14-8m-14 8 27 6" stroke="#272a24" stroke-width="4" stroke-linecap="round"/><circle cx="360" cy="103" r="3" fill="#443627"/>
+<!-- platform -->
+<path d="M0 349H746L688 415H0Z" fill="url(#tile)" stroke="#181f20" stroke-width="4"/><path d="M0 413H688L668 431H0Z" fill="#34423d"/><path d="M15 399H703" stroke="#b5a06b" stroke-width="4" stroke-dasharray="16 11"/>
+<g stroke="#a09373" stroke-width="5" fill="#1a3030"><path d="M740 102V381m277-270v230"/><path d="M723 102H1033L1008 78H762Z" fill="url(#steel)"/></g>
+<path d="M740 102l277 8-8 9H750Z" fill="#51615d"/>
+<g stroke="#6a8178" stroke-width="3" fill="none"><path d="M805 106v45m144-40v39"/></g><rect x="834" y="132" width="89" height="67" rx="4" fill="#111f22" stroke="#9a926b" stroke-width="3"/><text x="878" y="151" fill="#c3c1a7" font-family="monospace" font-size="12" text-anchor="middle">PLATFORM</text><text x="878" y="187" fill="#ffce87" font-family="monospace" font-weight="bold" font-size="37" text-anchor="middle">9</text>
+<g fill="#142527" stroke="#79877a" stroke-width="4"><path d="M790 276v-67h14v67"/><rect x="777" y="198" width="40" height="30" rx="4"/><path d="M793 226V297"/></g><circle cx="797" cy="213" r="64" fill="url(#lamp)"/><circle cx="797" cy="213" r="8" fill="#ffce78"/>
+<!-- lanterns and reflected amber -->
+<g fill="#f9d58e"><circle cx="35" cy="159" r="67" fill="url(#lamp)"/><circle cx="702" cy="159" r="62" fill="url(#lamp)"/><rect x="28" y="143" width="14" height="28" rx="4"/><rect x="695" y="143" width="14" height="28" rx="4"/></g>
+<g stroke="#d0ac68" opacity=".36" stroke-linecap="round"><path d="M75 441h120m-79 12h58m-103 22h109m-59 21h84m-110 22h45M769 367h43m-32 15h34m-62 36h66m-54 45h83m-45 23h53" stroke-width="4"/></g>
+<path d="M690 272Q900 229 1100 281V431Q922 382 690 420Z" fill="url(#fog)"/>
+</svg>
