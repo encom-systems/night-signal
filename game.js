@@ -16,10 +16,11 @@ function render(){
  $("status").textContent=state.solved?"COMPLETE":state.locked?"LOCKED":"SEARCHING";$("status").className="badge"+(state.locked?" locked":"");
  $("clue").hidden=!state.locked;$("result").hidden=!state.solved;$("dial").disabled=state.locked;$("minus").disabled=state.locked;$("plus").disabled=state.locked;$("lock").disabled=state.locked;
  $("code").textContent=state.solved?"2 1 3":(state.input+"___").slice(0,3).split("").join(" ");for(const b of $("choices").querySelectorAll("button"))b.disabled=state.solved;$("clear").disabled=state.solved;
+ document.dispatchEvent(new CustomEvent("night-signal-progress",{detail:{solved:state.solved}}));
 }
 function setChannel(n){if(!state.locked){state.channel=Math.max(1,Math.min(12,n));save();render()}}
 $("dial").addEventListener("input",e=>setChannel(Number(e.target.value)));$("minus").onclick=()=>setChannel(state.channel-1);$("plus").onclick=()=>setChannel(state.channel+1);
 $("lock").onclick=()=>{if(state.channel===7){state.locked=true;save();render();$("clue").scrollIntoView({block:"nearest",behavior:"smooth"});}else{$("hint").textContent="Unstable signal. Sweep until you find a clear carrier."}};
 $("choices").addEventListener("click",e=>{const b=e.target.closest("button[data-code]");if(!b||!state.locked||state.solved)return;state.input=(state.input+b.dataset.code).slice(0,3);render();if(state.input.length===3){if(isCallSign(state.input)){state.solved=true;save();render();$("result").scrollIntoView({block:"nearest",behavior:"smooth"});}else{$("code").textContent="RETRY";state.input="";}}});
-$("clear").onclick=()=>{state.input="";render()};$("reset").onclick=()=>{if(window.confirm("Restart Chapter 01 on this device?")){state={channel:1,locked:false,solved:false,input:""};save();render();window.scrollTo({top:0,behavior:"smooth"});}};render();
+$("clear").onclick=()=>{state.input="";render()};$("reset").onclick=()=>{if(window.confirm("Restart both chapters on this device?")){state={channel:1,locked:false,solved:false,input:""};try{localStorage.removeItem("night-signal-station-v02")}catch{};document.dispatchEvent(new Event("night-signal-reset"));save();render();window.scrollTo({top:0,behavior:"smooth"});}};render();
 })();
