@@ -30,6 +30,7 @@ function render(){
  for(const k of ["departure","destination","token"])$(k).disabled=solved;
  if(solved){$("departure").value="02:17";$("destination").value="North Lantern";$("token").value="Crescent";}
  $("station-ending").hidden=!unlocked||!solved;
+ document.dispatchEvent(new CustomEvent("night-signal-station-progress",{detail:{solved:unlocked&&solved}}));
  $("station-feedback").textContent=solved?"Departure record restored.":seen.length===3?"All clues found. Enter the record.":"Investigate all three locations first.";
 }
 document.addEventListener("night-signal-progress",e=>{unlocked=e.detail.solved;render();});
